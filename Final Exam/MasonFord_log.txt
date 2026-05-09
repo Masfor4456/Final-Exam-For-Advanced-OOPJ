@@ -1,0 +1,7 @@
+Log started.
+Starting the application.
+Buildings ArrayList created and filled.
+Iterative print complete.
+Recursive print complete.
+Preparing to display log file.
+Program terminating.
